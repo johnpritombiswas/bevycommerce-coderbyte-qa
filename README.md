@@ -64,5 +64,5 @@ All issues follow a Jira-style bug report template including:
 ---
 
 ## 🧑‍💻 Tester
-**Your Name** — Manual QA  
+**John Pritom Biswas** — Functional QA  
 Tested as part of Coderbyte QA Assessment
